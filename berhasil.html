@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pendaftaran Berhasil — OSIS SMKN 64 Jakarta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="berhasil.css" />
+</head>
+<body>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Background shapes -->
+  <div class="bg-layer">
+    <div class="ring r1"></div>
+    <div class="ring r2"></div>
+    <div class="ring r3"></div>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+  </div>
+
+  <div class="page">
+
+    <!-- Top Bar -->
+    <div class="topbar">
+      <div class="topbar-logo">OSIS SMKN 64 Jakarta</div>
+      <div class="topbar-tahun">2025 / 2026</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="content">
+
+      <!-- Checkmark -->
+      <div class="check-wrapper">
+        <svg class="check-ring-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+          <circle class="ring-track" cx="80" cy="80" r="70"/>
+          <circle class="ring-fill"  cx="80" cy="80" r="70"/>
+        </svg>
+        <div class="check-icon">
+          <svg viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg">
+            <polyline class="check-tick" points="10,28 22,40 44,16"/>
+          </svg>
+        </div>
+        <div class="star-burst">
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <!-- Headline -->
+      <div class="headline-wrap">
+        <p class="sub-label">Selamat!</p>
+        <h1 class="headline">PENDAFTARAN<br><span>BERHASIL</span></h1>
+        <p class="desc">Kamu telah resmi terdaftar sebagai calon anggota OSIS.<br>Pantau pengumuman selanjutnya melalui papan informasi sekolah.</p>
+      </div>
+
+      <!-- Info Card -->
+      <div class="info-card" id="infoCard">
+        <div class="info-card-header">
+          <span class="info-card-tag">DATA PENDAFTAR</span>
+          <span class="info-card-id" id="regId">—</span>
+        </div>
+        <div class="info-grid">
+          <div class="info-row">
+            <span class="info-key">Nama Lengkap</span>
+            <span class="info-val" id="d-nama">—</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Kelas</span>
+            <span class="info-val" id="d-kelas">—</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Jurusan</span>
+            <span class="info-val" id="d-jurusan">—</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">No. Kontak</span>
+            <span class="info-val" id="d-kontak">—</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Jenis Kelamin</span>
+            <span class="info-val" id="d-gender">—</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Waktu Daftar</span>
+            <span class="info-val" id="d-waktu">—</span>
+          </div>
+        </div>
+        <div class="info-card-footer">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Menunggu Verifikasi
+          </div>
+        </div>
+      </div>
+
+      <!-- Steps next -->
+      <div class="next-steps">
+        <h3 class="next-title">Langkah Selanjutnya</h3>
+        <div class="steps-list">
+          <div class="step-item" style="--d:0.1s">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <strong>Simpan Data Ini</strong>
+              <p>Screenshot halaman ini sebagai bukti pendaftaran kamu.</p>
+            </div>
+          </div>
+          <div class="step-item" style="--d:0.25s">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <strong>Pantau Pengumuman</strong>
+              <p>Cek papan informasi & grup WhatsApp sekolah secara berkala.</p>
+            </div>
+          </div>
+          <div class="step-item" style="--d:0.4s">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <strong>Ikuti Seleksi</strong>
+              <p>Hadir tepat waktu saat jadwal seleksi & wawancara diumumkan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="action-btns">
+        <a href="index.html" class="btn-back">
+          <span>←</span> Kembali ke Beranda
+        </a>
+        <button class="btn-print" onclick="window.print()">
+          <span>🖨</span> Cetak Bukti
+        </button>
+      </div>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 OSIS SMK 64 Jakarta — Memiliki tamatan yang Berbudi pekerti luhur, Berkarakter, Mandiri, Berprestasi dan Berjiwa Wirausaha</p>
+    </footer>
+
+  </div>
+
+  <script src="berhasil.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pendaftaran OSIS SMK Negeri 64 Jakarta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background decorations -->
+  <div class="bg-decor">
+    <div class="circle c1"></div>
+    <div class="circle c2"></div>
+    <div class="circle c3"></div>
+    <div class="stripe s1"></div>
+    <div class="stripe s2"></div>
+  </div>
+
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="badge">ORGANISASI SISWA INTRA SEKOLAH</div>
+      <h1 class="site-title">PENDAFTARAN<br><span>OSIS</span></h1>
+      <p class="site-sub">SMK Negeri 64 Jakarta — Tahun Ajaran 2025/2026</p>
+      <div class="header-line"></div>
+    </header>
+
+    <!-- Card Form -->
+    <main class="form-container" id="formContainer">
+      <div class="form-inner">
+
+        <div class="step-indicator">
+          <span class="step-dot active" id="dot1"></span>
+          <span class="step-line"></span>
+          <span class="step-dot" id="dot2"></span>
+          <span class="step-line"></span>
+          <span class="step-dot" id="dot3"></span>
+        </div>
+
+        <form id="osisForm" novalidate>
+
+          <!-- Nama Lengkap -->
+          <div class="field-group" data-step="1">
+            <label for="nama">Nama Lengkap</label>
+            <div class="input-wrap">
+              <span class="input-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </span>
+              <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap kamu" autocomplete="off" />
+            </div>
+            <span class="error-msg" id="err-nama"></span>
+          </div>
+
+          <!-- Kelas -->
+          <div class="field-group" data-step="1">
+            <label for="kelas">Kelas</label>
+            <div class="input-wrap">
+              <span class="input-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </span>
+              <select id="kelas" name="kelas">
+                <option value="" disabled selected>Pilih kelas kamu</option>
+                <option value="X">X</option>
+                <option value="XI">XI</option>
+                <option value="XII">XII</option>
+                
+              </select>
+              <span class="select-arrow">▾</span>
+            </div>
+            <span class="error-msg" id="err-kelas"></span>
+          </div>
+
+          <!-- Jurusan -->
+          <div class="field-group" data-step="2">
+            <label for="jurusan">Jurusan</label>
+            <div class="input-wrap">
+              <span class="input-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              </span>
+              <select id="jurusan" name="jurusan">
+                <option value="" disabled selected>Pilih jurusan kamu</option>
+                <option value="TKJ">Desain Komunikasi Visual (DKV)</option>
+                <option value="RPL">Rekayasa Perangkat Lunak (RPL)</option>
+              </select>
+              <span class="select-arrow">▾</span>
+            </div>
+            <span class="error-msg" id="err-jurusan"></span>
+          </div>
+
+          <!-- No Kontak -->
+          <div class="field-group" data-step="2">
+            <label for="kontak">No. Kontak (WhatsApp)</label>
+            <div class="input-wrap">
+              <span class="input-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.36 12 19.79 19.79 0 0 1 1.21 3.58 2 2 0 0 1 3.22 1.4h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+              </span>
+              <input type="tel" id="kontak" name="kontak" placeholder="Contoh: 08123456789" autocomplete="off" />
+            </div>
+            <span class="error-msg" id="err-kontak"></span>
+          </div>
+
+          <!-- Jenis Kelamin -->
+          <div class="field-group" data-step="3">
+            <label>Jenis Kelamin</label>
+            <div class="gender-group">
+              <label class="gender-card" for="laki">
+                <input type="radio" id="laki" name="jenis_kelamin" value="Laki-laki" />
+                <div class="gender-content">
+                  <span class="gender-icon">♂</span>
+                  <span class="gender-label">Laki-laki</span>
+                </div>
+              </label>
+              <label class="gender-card" for="perempuan">
+                <input type="radio" id="perempuan" name="jenis_kelamin" value="Perempuan" />
+                <div class="gender-content">
+                  <span class="gender-icon">♀</span>
+                  <span class="gender-label">Perempuan</span>
+                </div>
+              </label>
+            </div>
+            <span class="error-msg" id="err-gender"></span>
+          </div>
+
+          <!-- Submit -->
+          <div class="field-group submit-group" data-step="3">
+      <button type="submit" class="btn-submit" id="btnSubmit">
+        <span class="btn-text">DAFTAR SEKARANG</span>
+        <span class="btn-icon">→</span>
+      </button>
+    </div>
+
+        </form>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 OSIS SMK 64 Jakarta — Memiliki tamatan yang Berbudi pekerti luhur, Berkarakter, Mandiri, Berprestasi dan Berjiwa Wirausaha</p>
+    </footer>
+  </div>
+
+  <!-- Success Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box" id="modalBox">
+      <div class="modal-icon">✓</div>
+      <h2 class="modal-title">Pendaftaran Berhasil!</h2>
+      <p class="modal-msg">Selamat, <strong id="modalNama"></strong>!<br>Data kamu telah kami terima. Pantau pengumuman selanjutnya.</p>
+      <div class="modal-info" id="modalInfo"></div>
+      <button class="modal-close" id="modalClose">Tutup</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
